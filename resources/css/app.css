@@ -42,3 +42,12 @@ body {
     font-family: "Playfair Display", Georgia, serif;
 }
 
+@import 'tailwindcss';
+@source '../views';
+@theme {
+    --color-paper: #F7F4ED;
+    --color-moss: #52624F;
+    --color-clay: #9A613F;
+    --color-ink: #302F2A;
+    --color-line: #E5E0D5;
+}
